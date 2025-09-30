@@ -1,4 +1,39 @@
 # About_Me
-👋 Hello! I'm Tamason – your friendly data explorer. I transform complex spreadsheets and raw data into clear, interactive dashboards with Excel, Power BI, and Tableau.
+# Hi there 👋, I'm Tamason
 
+## 🚀 About Me
+- 🎓 Background: Data enthusiast with experience in Excel, Power BI, and Tableau  
+- 💻 Interested in: Data Analysis | Automation | Dashboarding | Reporting  
+- 🌱 Currently learning: Advanced Power BI features & Python for Data Analytics  
+- 🎯 Goal: Build practical tools and dashboards that turn raw data into actionable insights  
+
+---
+
+## 🛠️ Skills & Tools
+- **Excel:** Advanced Formulas, Pivot Tables, VBA, Power Query  
+- **Python:** Pandas, Tkinter, Automation  
+- **Data Visualization:** Power BI, Tableau, Excel Charts  
+- **Others:** SQL basics, Dashboard storytelling, Git & GitHub  
+
+---
+
+## 💼 Services
+I also provide **custom Excel and Data solutions**, including:  
+- 📊 Financial planning & budgeting templates  
+- 🎲 Betting/odds calculation workbooks  
+- 💹 Stock & investment trackers  
+- 🧮 Automated dashboards and reporting tools  
+- ⚡ Custom formulas, VBA scripts, and workflow optimization  
+
+👉 If you need a custom solution, feel free to reach out!  
+
+---
+
+## 📫 How to reach me
+- Email: Piratetamason@gmail.com    
+- Portfolio/Website: 
+
+---
+
+⭐️ From [Tamason](https://github.com/TamasonSU)
 
